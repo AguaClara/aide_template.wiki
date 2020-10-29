@@ -11,8 +11,8 @@ Here's an example of one of our models: The Single-Tank Sedimentor (AKA Sediment
 * Create new models specific to 1-5 or 12-60 Liter-per-second plants that also conform to three-level design
 
 **Fall 2020 Members:**
-* Paul Rozzi ([pgr38@cornell.edu](pgr38@cornell.edu))
-* Julia Ahrens ([jta44@cornell.edu](jta44@cornell.edu))
+* Paul Rozzi (pgr38@cornell.edu)
+* Julia Ahrens (jta44@cornell.edu)
 
 **Useful links:**
 * [Fall 2020 Symposium Presentation](https://docs.google.com/presentation/d/1h910qIkZwTeO9db_NvOEfLABipZYnbnhcD1RHxL98jA/edit?usp=sharing)
