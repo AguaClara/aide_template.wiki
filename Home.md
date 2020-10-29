@@ -15,5 +15,5 @@ Here's an example of one of our models: The Single-Tank Sedimentor (AKA Sediment
 * Julia Ahrens ([jta44@cornell.edu](jta44@cornell.edu))
 
 **Useful links:**
-[Fall 2020 Symposium Presentation](https://docs.google.com/presentation/d/1h910qIkZwTeO9db_NvOEfLABipZYnbnhcD1RHxL98jA/edit?usp=sharing)
-[AguaClara's Onshape Folder](https://cad.onshape.com/documents?nodeId=2b048e99cf2e80f579fc30ea&resourceType=folder)
+* [Fall 2020 Symposium Presentation](https://docs.google.com/presentation/d/1h910qIkZwTeO9db_NvOEfLABipZYnbnhcD1RHxL98jA/edit?usp=sharing)
+* [AguaClara's Onshape Folder](https://cad.onshape.com/documents?nodeId=2b048e99cf2e80f579fc30ea&resourceType=folder)
