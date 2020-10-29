@@ -3,7 +3,7 @@ Welcome to the wiki for AIDE: Onshape, formerly known as AIDE: Template!
 The AIDE: Onshape team works on the 3D models that the AguaClara infrastructure design engine (AIDE) will use to generate custom plants for anyone with access to a web browser. Our models change shape, size, and quantity based on basic or expert user inputs that are converted to useful geometric dimensions by code from the AIDE: Featurescript Team.
 
 Here's an example of one of our models: The Single-Tank Sedimentor (AKA Sedimentor 1)
-
+![onshapepres_7](https://user-images.githubusercontent.com/43451522/97598968-e1b2f280-19dd-11eb-8817-5d82c7c27892.PNG)
 
 **Our Fall 2020 Goals:**
 * Standardize variable names and conventions across the board
